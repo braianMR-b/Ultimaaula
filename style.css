@@ -1,0 +1,58 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background-color: rgb(70, 28, 109);
+    text-align: justify;
+    color: aliceblue;
+}
+
+.bemvindo{
+    background-color: rgb(70, 19, 114);
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.bemvindo h1{
+    color: rgb(165, 38, 137);
+    padding: 12px;
+    text-shadow: rgb(129, 37, 37) 2px 2px;
+}
+
+.bemvindo a button{
+    padding: 8px 18px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgba(25, 1, 86, 0.705);
+    color: aliceblue;
+}
+
+.main .img img{
+    max-width: 400px;
+    border-radius: 50%;
+}
+
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px;
+}
+
+.main .text{
+    padding: 36px;
+}
+
+.secundaria{
+    display: flex;
+    flex-direction: column;
+    padding: 48px;
+    align-items: center;
+}
